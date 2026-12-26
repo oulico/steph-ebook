@@ -1,240 +1,269 @@
 {
- "schema_version": 2,
- "generated_at": "2026-12-26T02:15:43+00:00",
- "generator": "steph-ebook fork (SEM)",
- "apps": [
-  {
-   "package": "com.nhn.android.webtoon",
-   "label": "네이버 웹툰",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.nhn.android.webtoon.png",
-   "variants": [
+  "schema_version": 2,
+  "generated_at": "2026-12-26T02:15:43+00:00",
+  "generator": "steph-ebook fork (SEM)",
+  "apps": [
     {
-     "version": "2.47.2",
-     "min_sdk": 28,
-     "abis": [],
-     "patches": [],
-     "target_sdk": 36,
-     "version_code": "24702400",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.nhn.android.webtoon/2.47.2/naver-webtoon-2.47.2.apk",
-     "size": 27959397,
-     "sha256": "a3b01fb8500c384b130aa27e0ad222b424e5a025a112b2830509d5629c13e547",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     },
-     "format": "apk"
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "org.koreader.launcher",
-   "label": "KOReader · 우리집 도서관 리더",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/org.koreader.launcher.png",
-   "variants": [
+      "package": "com.nhn.android.webtoon",
+      "label": "네이버 웹툰",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.nhn.android.webtoon.png",
+      "variants": [
+        {
+          "version": "2.47.2",
+          "min_sdk": 28,
+          "abis": [],
+          "patches": [],
+          "target_sdk": 36,
+          "version_code": "24702400",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.nhn.android.webtoon/2.47.2/naver-webtoon-2.47.2.apk",
+          "size": 27959397,
+          "sha256": "a3b01fb8500c384b130aa27e0ad222b424e5a025a112b2830509d5629c13e547",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          },
+          "format": "apk"
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "v2026.07.1",
-     "version_code": "119462",
-     "min_sdk": 18,
-     "target_sdk": 30,
-     "abis": [
-      "arm64-v8a"
-     ],
-     "format": "apk",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/org.koreader.launcher/v2026.07.1/koreader-2026.07.1-arm64.apk",
-     "size": 30084751,
-     "sha256": "89cecbe06eacd2ff7d91e37152d6beeb52809f2ca38060b6515ed8b00d152412",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     },
-     "patches": []
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "com.kobobooks.android.fnac",
-   "label": "Kobo by Fnac · 프랑스 책",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.kobobooks.android.fnac.png",
-   "variants": [
+      "package": "org.koreader.launcher",
+      "label": "KOReader · 우리집 도서관 리더",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/org.koreader.launcher.png",
+      "variants": [
+        {
+          "version": "v2026.07.1",
+          "version_code": "119462",
+          "min_sdk": 18,
+          "target_sdk": 30,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "format": "apk",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/org.koreader.launcher/v2026.07.1/koreader-2026.07.1-arm64.apk",
+          "size": 30084751,
+          "sha256": "89cecbe06eacd2ff7d91e37152d6beeb52809f2ca38060b6515ed8b00d152412",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          },
+          "patches": []
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "10.8.2.39915",
-     "min_sdk": 29,
-     "abis": [],
-     "patches": [],
-     "target_sdk": 35,
-     "version_code": "39915",
-     "splits": [
-      "config.arm64_v8a",
-      "config.mdpi"
-     ],
-     "format": "xapk",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.kobobooks.android.fnac/10.8.2.39915/kobo-by-fnac-10.8.2.39915.xapk",
-     "size": 242225410,
-     "sha256": "280064fb1fffb610c33694df4255e4308976339fcad1411e9844e5fe6ec89654",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     }
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "com.vivlio.mobile.app",
-   "label": "Vivlio · 프랑스 책",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.vivlio.mobile.app.png",
-   "variants": [
+      "package": "com.kobobooks.android.fnac",
+      "label": "Kobo by Fnac · 프랑스 책",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.kobobooks.android.fnac.png",
+      "variants": [
+        {
+          "version": "10.8.2.39915",
+          "min_sdk": 29,
+          "abis": [],
+          "patches": [],
+          "target_sdk": 35,
+          "version_code": "39915",
+          "splits": [
+            "config.arm64_v8a",
+            "config.mdpi"
+          ],
+          "format": "xapk",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.kobobooks.android.fnac/10.8.2.39915/kobo-by-fnac-10.8.2.39915.xapk",
+          "size": 242225410,
+          "sha256": "280064fb1fffb610c33694df4255e4308976339fcad1411e9844e5fe6ec89654",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          }
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "3.8.1",
-     "min_sdk": 24,
-     "abis": [],
-     "patches": [],
-     "target_sdk": 36,
-     "version_code": "380119077",
-     "splits": [
-      "config.arm64_v8a",
-      "config.en",
-      "config.mdpi"
-     ],
-     "format": "xapk",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.vivlio.mobile.app/3.8.1/vivlio-3.8.1.xapk",
-     "size": 187443847,
-     "sha256": "3bd91e0961566a144b9dd4f6b0a8a74c0e9d36893e87289592f15effc68ea707",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     }
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "com.amazon.kindle",
-   "label": "Kindle · 아마존",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.amazon.kindle.png",
-   "variants": [
+      "package": "com.vivlio.mobile.app",
+      "label": "Vivlio · 프랑스 책",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.vivlio.mobile.app.png",
+      "variants": [
+        {
+          "version": "3.8.1",
+          "min_sdk": 24,
+          "abis": [],
+          "patches": [],
+          "target_sdk": 36,
+          "version_code": "380119077",
+          "splits": [
+            "config.arm64_v8a",
+            "config.en",
+            "config.mdpi"
+          ],
+          "format": "xapk",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.vivlio.mobile.app/3.8.1/vivlio-3.8.1.xapk",
+          "size": 187443847,
+          "sha256": "3bd91e0961566a144b9dd4f6b0a8a74c0e9d36893e87289592f15effc68ea707",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          }
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "14.146.100",
-     "min_sdk": 28,
-     "abis": [
-      "armeabi-v7a"
-     ],
-     "patches": [],
-     "target_sdk": 36,
-     "version_code": "1306036210",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.amazon.kindle/14.146.100/kindle-14.146.100.apk",
-     "size": 152978367,
-     "sha256": "2d1e1983a44626e33beba971ab922223b6fb20fe4c445e32bd6e2f42a3a8f128",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     },
-     "format": "apk"
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "com.google.android.apps.books",
-   "label": "Google Play 도서",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.google.android.apps.books.png",
-   "variants": [
+      "package": "com.amazon.kindle",
+      "label": "Kindle · 아마존",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.amazon.kindle.png",
+      "variants": [
+        {
+          "version": "14.146.100",
+          "min_sdk": 28,
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "patches": [],
+          "target_sdk": 36,
+          "version_code": "1306036210",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.amazon.kindle/14.146.100/kindle-14.146.100.apk",
+          "size": 152978367,
+          "sha256": "2d1e1983a44626e33beba971ab922223b6fb20fe4c445e32bd6e2f42a3a8f128",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          },
+          "format": "apk"
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "2026.11.27.0",
-     "min_sdk": 24,
-     "abis": [
-      "arm64-v8a"
-     ],
-     "patches": [],
-     "target_sdk": 37,
-     "version_code": "404601",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.google.android.apps.books/2026.11.27.0/play-books-2026.11.27.0.apk",
-     "size": 23988745,
-     "sha256": "da1c7838a4d8c99cdea4fe9830635759692e62ab5025109074fa41295c635ae2",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     },
-     "format": "apk"
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "youscribe.mobileapp",
-   "label": "YouScribe · 프랑스어",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/youscribe.mobileapp.png",
-   "variants": [
+      "package": "com.google.android.apps.books",
+      "label": "Google Play 도서",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.google.android.apps.books.png",
+      "variants": [
+        {
+          "version": "2026.11.27.0",
+          "min_sdk": 24,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "patches": [],
+          "target_sdk": 37,
+          "version_code": "404601",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.google.android.apps.books/2026.11.27.0/play-books-2026.11.27.0.apk",
+          "size": 23988745,
+          "sha256": "da1c7838a4d8c99cdea4fe9830635759692e62ab5025109074fa41295c635ae2",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          },
+          "format": "apk"
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "7.7.7",
-     "min_sdk": 24,
-     "abis": [],
-     "patches": [],
-     "target_sdk": 36,
-     "version_code": "307000151",
-     "splits": [
-      "config.armeabi_v7a",
-      "config.en",
-      "config.fr",
-      "config.mdpi"
-     ],
-     "format": "xapk",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/youscribe.mobileapp/7.7.7/youscribe-7.7.7.xapk",
-     "size": 70669638,
-     "sha256": "1dcca6248153d9ebd66d595a43a7abfa9550c767f9d0b3b04a036dcfb7b1bd09",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     }
-    }
-   ],
-   "patches": []
-  },
-  {
-   "package": "org.readera",
-   "label": "ReadEra · EPUB 리더",
-   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/org.readera.png",
-   "variants": [
+      "package": "youscribe.mobileapp",
+      "label": "YouScribe · 프랑스어",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/youscribe.mobileapp.png",
+      "variants": [
+        {
+          "version": "7.7.7",
+          "min_sdk": 24,
+          "abis": [],
+          "patches": [],
+          "target_sdk": 36,
+          "version_code": "307000151",
+          "splits": [
+            "config.armeabi_v7a",
+            "config.en",
+            "config.fr",
+            "config.mdpi"
+          ],
+          "format": "xapk",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/youscribe.mobileapp/7.7.7/youscribe-7.7.7.xapk",
+          "size": 70669638,
+          "sha256": "1dcca6248153d9ebd66d595a43a7abfa9550c767f9d0b3b04a036dcfb7b1bd09",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          }
+        }
+      ],
+      "patches": []
+    },
     {
-     "version": "26.12.04",
-     "min_sdk": 23,
-     "abis": [],
-     "patches": [],
-     "target_sdk": 36,
-     "version_code": "2380",
-     "splits": [
-      "config.arm64_v8a",
-      "config.mdpi"
-     ],
-     "format": "xapk",
-     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/org.readera/26.12.04/readera-26.12.04.xapk",
-     "size": 18614587,
-     "sha256": "2396c166350bdbba752fdc8e3358583d799ed20b7a1bc38e1f4cf82274e9cbca",
-     "status": "mirrored",
-     "last_check": "2026-12-26",
-     "source": {
-      "type": "mirror",
-      "name": "cloudflare-r2"
-     }
+      "package": "org.readera",
+      "label": "ReadEra · EPUB 리더",
+      "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/org.readera.png",
+      "variants": [
+        {
+          "version": "26.12.04",
+          "min_sdk": 23,
+          "abis": [],
+          "patches": [],
+          "target_sdk": 36,
+          "version_code": "2380",
+          "splits": [
+            "config.arm64_v8a",
+            "config.mdpi"
+          ],
+          "format": "xapk",
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/org.readera/26.12.04/readera-26.12.04.xapk",
+          "size": 18614587,
+          "sha256": "2396c166350bdbba752fdc8e3358583d799ed20b7a1bc38e1f4cf82274e9cbca",
+          "status": "mirrored",
+          "last_check": "2026-12-26",
+          "source": {
+            "type": "mirror",
+            "name": "cloudflare-r2"
+          }
+        }
+      ],
+      "patches": []
+    },
+    {
+      "package": "com.kobobooks.android",
+      "label": "Kobo (international) · livres en français",
+      "icon": "icons/com.kobobooks.android.png",
+      "variants": [
+        {
+          "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.kobobooks.android/11.3/kobo-11.3-arm64.xapk",
+          "version": "11.3",
+          "version_code": "40526",
+          "min_sdk": 29,
+          "target_sdk": 37,
+          "format": "xapk",
+          "size": 364068266,
+          "sha256": "802e91d3d9466d72cab4fe08e036555d51953706fefb600f0e1d8cd2076c0bd6",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "splits": [
+            "base",
+            "config.arm64_v8a",
+            "config.fr",
+            "config.ko",
+            "config.en",
+            "config.xxhdpi"
+          ],
+          "status": "mirrored"
+        }
+      ]
     }
-   ],
-   "patches": []
-  }
- ]
+  ]
 }

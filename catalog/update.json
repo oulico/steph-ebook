@@ -1,6 +1,6 @@
 {
  "notice": {
-  "id": 2026122611,
+  "id": 2026122612,
   "context": "스테파니의 이북: 메뉴(≡) → 우리집 도서관에서 가족 서재 책을 바로 읽을 수 있어요."
  },
  "update_version": "1.0.02",
@@ -144,6 +144,23 @@
    "update_history": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/app/org.readera/update_history.json",
    "minimum_android_sdk": 23,
    "sha256": "2396c166350bdbba752fdc8e3358583d799ed20b7a1bc38e1f4cf82274e9cbca",
+   "format": "xapk"
+  },
+  {
+   "label": "Kobo (international) · livres en français",
+   "package": "com.kobobooks.android",
+   "icon_url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/icon_placeholder.png",
+   "apk_url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/com.kobobooks.android/11.3/kobo-11.3-arm64.xapk",
+   "apk_size": 364068266,
+   "icon_version": 0,
+   "version": "11.3",
+   "version_code": "40526",
+   "date": null,
+   "date_count": 0,
+   "is_update_target": true,
+   "update_history": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/app/com.kobobooks.android/update_history.json",
+   "minimum_android_sdk": 29,
+   "sha256": "802e91d3d9466d72cab4fe08e036555d51953706fefb600f0e1d8cd2076c0bd6",
    "format": "xapk"
   }
  ]
