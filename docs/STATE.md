@@ -25,3 +25,5 @@
 
 - 우리집 도서관(seojae): 공개 https://books.kazmatincal.me (OPDS /opds/, KOSync /kosync/) · 테일넷 http://100.117.237.18:8084
   앱 메뉴: 우리집 도서관 열기 / 우리집 도서관 연결 안내 · 안내 문서 docs/HOME_LIBRARY.md
+- 다국어: src/I18n.js — 기기 언어(fr)면 프랑스어, 아니면 한국어. 런처 이름도 res/values-fr/strings.xml (L'ebook de Stéphanie)
+- v1.0.02 (versionCode 3): i18n
