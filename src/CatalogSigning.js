@@ -5,14 +5,14 @@
 // 검증을 통과한 카탈로그만 신뢰한다.
 //
 // 키 관리:
-//   개인키  ~/Work/SEM/keys/catalog-signing.pem  (오프라인 보관, 저장소 커밋 금지)
+//   개인키  ~/Work/steph-ebook/keys/catalog-signing.pem  (오프라인 보관, 저장소 커밋 금지)
 //   공개키  아래 PUBLIC_KEY_B64 (앱에 내장)
 //   서명    python3 scripts/sign_catalog.py → catalog/update.json.sig
 //
 // 주의: 공개키를 바꾸면 앱도 함께 배포해야 한다(구버전 앱은 새 카탈로그를 거부).
 import nacl from 'tweetnacl';
 
-export const PUBLIC_KEY_B64 = 'NU8kZC2NysJ9DDso0y/OnuSn1iVhLoi4838aFK79zos=';
+export const PUBLIC_KEY_B64 = 'mnoBUqFY3huuh11vDqF3ARqjw6SpmyWREXb7UqwXGsA=';
 
 // RN(Hermes)에는 Buffer/atob 가 없으므로 자체 base64 디코더를 쓴다.
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';

@@ -59,7 +59,7 @@ import {
 Text.defaultProps = Text.defaultProps || {};
 Text.defaultProps.allowFontScaling = false;
 
-const githubPage = 'https://github.com/nerious2/SEM';
+const githubPage = 'https://github.com/oulico/steph-ebook';
 
 const MainScreen = ({navigation, route}) => {
   const [pathApps, setPathApps] = useState([]);
@@ -282,7 +282,7 @@ const MainScreen = ({navigation, route}) => {
   const backAction = () => {
 
 
-    Alert.alert("종료", "모두의 이북을 종료하시겠습니까?", [
+    Alert.alert("종료", "스테파니의 이북을 종료하시겠습니까?", [
       {
         text: "취소",
         onPress: () => null,
@@ -359,7 +359,7 @@ const MainScreen = ({navigation, route}) => {
     }
 
 
-    Alert.alert("앱 초기화", "모두의 이북 앱을 초기화하시겠습니까?\n문제가 발생한 경우에만 초기화를 하시기를 권장합니다.", [
+    Alert.alert("앱 초기화", "스테파니의 이북 앱을 초기화하시겠습니까?\n문제가 발생한 경우에만 초기화를 하시기를 권장합니다.", [
       {
         text: "취소",
         onPress: () => null,
@@ -436,7 +436,7 @@ const MainScreen = ({navigation, route}) => {
         
         setRefreshText('앱 초기화 성공');
 
-        Alert.alert("앱 초기화 완료", "모두의 이북 앱을 초기화하였습니다.\n앱을 다시 실행하시면 서버에서 모든 정보를 다시 가져옵니다.\n\n앱을 종료합니다.", [
+        Alert.alert("앱 초기화 완료", "스테파니의 이북 앱을 초기화하였습니다.\n앱을 다시 실행하시면 서버에서 모든 정보를 다시 가져옵니다.\n\n앱을 종료합니다.", [
             { text: "확인", onPress: () => {
                 // 앱 종료
                 RNExitApp.exitApp();
@@ -1084,14 +1084,14 @@ const MainScreen = ({navigation, route}) => {
             if (isEmergencyUpdate|| savedAppSetting.current.updateAlertEnable) {
 
               const emergencyTitle = '중요 업데이트';
-              const emergencyContents = '모두의 이북 앱의 새로운 버전이 출시되었습니다. 업데이트를 하지 않을 시 앱을 사용하실 수 없습니다.';
+              const emergencyContents = '스테파니의 이북 앱의 새로운 버전이 출시되었습니다. 업데이트를 하지 않을 시 앱을 사용하실 수 없습니다.';
               const emergencySelect = [
                 {text: '종료', onPress: () => 'exit'},
                 {text: '업데이트', onPress: () => 'yes'},
               ];
 
               const normalTitle = '업데이트';
-              const normalContents = '모두의 이북 앱의 새로운 버전이 출시되었습니다.';
+              const normalContents = '스테파니의 이북 앱의 새로운 버전이 출시되었습니다.';
               const normalSelect = [
                 {text: '알림끄기', onPress: () => 'disable'},
                 {text: '취소', onPress: () => 'no'},
@@ -2053,7 +2053,7 @@ const MainScreen = ({navigation, route}) => {
         {/* 새로고침 버튼 */}
         {/* <RefreshButton /> */}
 
-        {/* 모두의 이북 정보 */}
+        {/* 스테파니의 이북 정보 */}
 
         <View style={{alignItems: 'center', justifyContent: 'center', marginBottom: 15, height: 65,}}>
           <Pressable

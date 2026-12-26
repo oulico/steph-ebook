@@ -44,7 +44,7 @@ no_check_bucket = true
 EOF
 
 echo "▶ rclone → s3://${R2_BUCKET}/ (from ${SRC})"
-rclone --config "$TMP_CONF" sync "$SRC" "sem-r2:${R2_BUCKET}" \
+rclone --config "$TMP_CONF" copy "$SRC" "sem-r2:${R2_BUCKET}" \
   --s3-no-check-bucket --checksum --transfers 4 --stats-one-line --stats 10s \
   --exclude "*.tmp" "${@:2}"
 

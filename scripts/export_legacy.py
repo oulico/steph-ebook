@@ -27,6 +27,7 @@ def main():
     ap.add_argument("--public-base", default="")
     ap.add_argument("--api", type=int, default=28)
     ap.add_argument("--app-dir", default="", help="앱별 update_history.json 을 쓸 디렉터리")
+    ap.add_argument("--update-version", default="1.0.06", help="앱 버전(DeviceInfo.getVersion()과 일치해야 업데이트 알림이 안 뜬다)")
     args = ap.parse_args()
 
     cat = json.load(open(args.catalog))
@@ -61,7 +62,7 @@ def main():
     doc = {
         "notice": {"id": int(datetime.datetime.now().strftime("%Y%m%d%H")),
                    "context": "카탈로그가 자동 생성되었습니다. 문의는 저장소 이슈로."},
-        "update_version": "1.0.06",
+        "update_version": args.update_version,
         "update_date": "2023-07-11",
         "update_url": "",
         "update_history": "빌드 스크립트로 생성된 카탈로그",
