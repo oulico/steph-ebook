@@ -30,6 +30,34 @@
    "patches": []
   },
   {
+   "package": "org.koreader.launcher",
+   "label": "KOReader · 우리집 도서관 리더",
+   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/org.koreader.launcher.png",
+   "variants": [
+    {
+     "version": "v2026.07.1",
+     "version_code": "119462",
+     "min_sdk": 18,
+     "target_sdk": 30,
+     "abis": [
+      "arm64-v8a"
+     ],
+     "format": "apk",
+     "url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/org.koreader.launcher/v2026.07.1/koreader-2026.07.1-arm64.apk",
+     "size": 30084751,
+     "sha256": "89cecbe06eacd2ff7d91e37152d6beeb52809f2ca38060b6515ed8b00d152412",
+     "status": "mirrored",
+     "last_check": "2026-12-26",
+     "source": {
+      "type": "mirror",
+      "name": "cloudflare-r2"
+     },
+     "patches": []
+    }
+   ],
+   "patches": []
+  },
+  {
    "package": "com.kobobooks.android.fnac",
    "label": "Kobo by Fnac · 프랑스 책",
    "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/com.kobobooks.android.fnac.png",

@@ -61,7 +61,7 @@ def main():
 
     doc = {
         "notice": {"id": int(datetime.datetime.now().strftime("%Y%m%d%H")),
-                   "context": "카탈로그가 자동 생성되었습니다. 문의는 저장소 이슈로."},
+                   "context": "스테파니의 이북: 메뉴(≡) → 우리집 도서관에서 가족 서재 책을 바로 읽을 수 있어요."},
         "update_version": args.update_version,
         "update_date": "2023-07-11",
         "update_url": "",

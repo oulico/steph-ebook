@@ -16,8 +16,12 @@
   Google Play 도서 2026.11.27.0 (minSdk 24, APK 24MB)
   YouScribe 7.7.7 (minSdk 24, XAPK 71MB, armeabi-v7a)
   ReadEra 26.12.04 (minSdk 23, XAPK 19MB)
+  KOReader v2026.07.1 (minSdk 18, APK 30MB arm64) — 우리집 도서관 OPDS/KOSync 리더
 - 서명키: android/app/steph-release.jks (+ android/keystore.properties, gitignored; 백업 ~/Work/steph-ebook/keys/)
 - 빌드: source scripts/env.sh && cd android && ./gradlew assembleRelease --offline
   산출물: android/app/build/outputs/apk/release/app-arm64-v8a-release.apk
 - 카탈로그 갱신: scripts/mirror_stage.py → catalog/apps.json → export_legacy.py --update-version 1.0.00 --api 30
   → sign_catalog.py --key ~/Work/steph-ebook/keys/catalog-signing.pem → r2 copy 앱파일/ histories → git push
+
+- 우리집 도서관(seojae): 공개 https://books.kazmatincal.me (OPDS /opds/, KOSync /kosync/) · 테일넷 http://100.117.237.18:8084
+  앱 메뉴: 우리집 도서관 열기 / 우리집 도서관 연결 안내 · 안내 문서 docs/HOME_LIBRARY.md

@@ -1,5 +1,29 @@
 import React, {useEffect, useContext, useState, useRef, createRef} from 'react';
-import {CATALOG_URL} from './Config';
+import {
+  CATALOG_URL,
+  HOME_LIBRARY_URL,
+  HOME_LIBRARY_OPDS_URL,
+  HOME_LIBRARY_TAILNET_URL,
+  HOME_LIBRARY_TAILNET_OPDS_URL,
+  HOME_LIBRARY_USER,
+} from './Config';
+
+const HOME_LIBRARY_GUIDE =
+  '우리집 도서관 연결 방법 (KOReader)\n\n' +
+  '1) 앱 목록에서 KOReader를 설치합니다.\n' +
+  '2) KOReader 실행 → ☰ 메뉴 → OPDS 카탈로그(돋보기/구름 아이콘) → "+" 새 카탈로그\n' +
+  '   · 이름: 우리집 도서관\n' +
+  '   · 주소: ' + HOME_LIBRARY_OPDS_URL + '\n' +
+  '   · 사용자: ' + HOME_LIBRARY_USER + '\n' +
+  '   · 비밀번호: 본인 가족 비밀번호\n' +
+  '3) 목록에서 책을 받아 읽으면 진행률·하이라이트가 자동 저장됩니다.\n' +
+  '4) 진행률 동기화: KOReader → ☰ → 설정 → 진행 동기화\n' +
+  '   · 서버: ' + HOME_LIBRARY_URL + '\n' +
+  '   · 사용자/비밀번호: 위와 동일\n\n' +
+  '집 Wi-Fi에서 테일스케일을 켜 두면 비밀번호 없이도 됩니다:\n' +
+  '   · OPDS: ' + HOME_LIBRARY_TAILNET_OPDS_URL + '\n' +
+  '   · 서버: ' + HOME_LIBRARY_TAILNET_URL + '\n' +
+  '   (처음 한 번 관리자 승인이 필요합니다. 웹에서도 열려면 앱 메뉴의 "우리집 도서관 열기"를 누르세요.)';
 import {verifyCatalogSignature} from './CatalogSigning';
 import {
   SafeAreaView,
@@ -1836,6 +1860,27 @@ const MainScreen = ({navigation, route}) => {
                     onSelect={async() => {
                       await menuRef.current.close();
                       resetApp();
+                    }}
+                  />
+                  <MenuOption
+                    text='우리집 도서관 열기'
+                    disabled={false}
+                    onSelect={async () => {
+                      await menuRef.current.close();
+                      Linking.openURL(HOME_LIBRARY_URL).catch(() => {
+                        ToastAndroid.show('웹 페이지를 열 수 없습니다.', ToastAndroid.SHORT);
+                      });
+                    }}
+                  />
+                  <MenuOption
+                    text='우리집 도서관 연결 안내'
+                    disabled={false}
+                    onSelect={async () => {
+                      await menuRef.current.close();
+                      Alert.alert('우리집 도서관 (KOReader)', HOME_LIBRARY_GUIDE, [
+                        {text: '도서관 열기', onPress: () => Linking.openURL(HOME_LIBRARY_URL).catch(() => {})},
+                        {text: '닫기', style: 'cancel'},
+                      ]);
                     }}
                   />
                   <MenuOption 

@@ -1,9 +1,9 @@
 {
  "notice": {
   "id": 2026122611,
-  "context": "카탈로그가 자동 생성되었습니다. 문의는 저장소 이슈로."
+  "context": "스테파니의 이북: 메뉴(≡) → 우리집 도서관에서 가족 서재 책을 바로 읽을 수 있어요."
  },
- "update_version": "1.0.00",
+ "update_version": "1.0.01",
  "update_date": "2023-07-11",
  "update_url": "",
  "update_history": "빌드 스크립트로 생성된 카탈로그",
@@ -25,6 +25,23 @@
    "update_history": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/app/com.nhn.android.webtoon/update_history.json",
    "minimum_android_sdk": 28,
    "sha256": "a3b01fb8500c384b130aa27e0ad222b424e5a025a112b2830509d5629c13e547",
+   "format": "apk"
+  },
+  {
+   "label": "KOReader · 우리집 도서관 리더",
+   "package": "org.koreader.launcher",
+   "icon_url": "https://raw.githubusercontent.com/oulico/steph-ebook/main/catalog/icons/org.koreader.launcher.png",
+   "apk_url": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/org.koreader.launcher/v2026.07.1/koreader-2026.07.1-arm64.apk",
+   "apk_size": 30084751,
+   "icon_version": 0,
+   "version": "v2026.07.1",
+   "version_code": "119462",
+   "date": "2026-12-26",
+   "date_count": 0,
+   "is_update_target": true,
+   "update_history": "https://pub-4e222128379e4d34bbb7d072d7235dd6.r2.dev/app/org.koreader.launcher/update_history.json",
+   "minimum_android_sdk": 18,
+   "sha256": "89cecbe06eacd2ff7d91e37152d6beeb52809f2ca38060b6515ed8b00d152412",
    "format": "apk"
   },
   {
